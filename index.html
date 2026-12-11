@@ -7,16 +7,20 @@
 <meta name="description" content="Portfolio of Bhaskar Raj, AI Backend Engineer: GenAI and LLM systems, document intelligence and scalable Python backends.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/styles.css">
 </head>
 <body>
   <!-- Layout only. All text, numbers and links live in data/profile.js -->
-  <header class="nav">
-    <div class="wrap nav-in">
-      <a class="logo" href="#top" id="logo"></a>
-      <nav aria-label="Sections">
-        <a href="#impact">Impact</a><a href="#work">Experience</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#contact" class="nav-cta">Contact</a>
+  <header class="bar">
+    <div class="wrap bar-in">
+      <a class="prompt" href="#top"><span class="g">~/</span><span id="handle"></span><span class="cur"></span></a>
+      <nav class="tabs" aria-label="Sections">
+        <a href="#impact"><span class="ext">{}</span>impact.json</a>
+        <a href="#work"><span class="ext">#</span>experience.log</a>
+        <a href="#projects"><span class="ext">/</span>projects</a>
+        <a href="#skills"><span class="ext">py</span>skills.py</a>
+        <a href="#contact" class="hot"><span class="ext">$</span>contact.sh</a>
       </nav>
     </div>
   </header>
@@ -24,66 +28,82 @@
   <main id="top">
     <section class="hero">
       <div class="wrap hero-in">
-        <div class="hero-copy">
-          <p class="avail" id="avail"></p>
-          <h1 id="name"></h1>
-          <p class="role" id="role"></p>
-          <p class="tagline" id="tagline"></p>
-          <ul class="chips" id="heroTags"></ul>
-          <div class="cta" id="cta"></div>
+        <div class="term" aria-label="Introduction">
+          <div class="chrome"><i></i><i></i><i></i><span>bash · bhaskar@portfolio</span></div>
+          <div class="term-body">
+            <p class="ln"><span class="ps">$</span> whoami</p>
+            <h1 id="name"></h1>
+            <p class="ln"><span class="ps">$</span> cat role.txt</p>
+            <p class="role" id="role"></p>
+            <p class="cm" id="tagline"></p>
+            <p class="ln"><span class="ps">$</span> ls stack/</p>
+            <ul class="chips" id="heroTags"></ul>
+            <p class="ln status" id="avail"></p>
+            <div class="cta" id="cta"></div>
+          </div>
         </div>
-        <figure class="hero-fig" id="pipeline"></figure>
+        <div class="editor" aria-label="Profile summary as code">
+          <div class="chrome"><i></i><i></i><i></i><span class="file">profile.json</span></div>
+          <pre class="code" id="codeView"></pre>
+        </div>
       </div>
     </section>
 
     <section class="band" id="impact">
       <div class="wrap">
-        <h2>Impact at a glance</h2>
+        <h2><span class="cm">//</span> impact</h2>
         <div class="stats" id="stats"></div>
       </div>
     </section>
 
     <section class="band alt" id="work">
       <div class="wrap">
-        <h2>Experience</h2>
-        <ol class="timeline" id="experience"></ol>
+        <h2><span class="cm">//</span> experience</h2>
+        <p class="lede"><span class="ps">$</span> git log --career --oneline</p>
+        <ol class="log" id="experience"></ol>
       </div>
     </section>
 
     <section class="band" id="projects">
       <div class="wrap">
-        <h2>Projects &amp; case studies</h2>
-        <p class="lede">Open any card for a short review: the problem, the approach and the result.</p>
+        <h2><span class="cm">//</span> projects</h2>
+        <p class="lede">Open any project for its review: the problem, the approach and the result.</p>
         <div class="cards" id="projectList"></div>
       </div>
     </section>
 
     <section class="band alt" id="reviews" hidden>
       <div class="wrap">
-        <h2>What people say</h2>
+        <h2><span class="cm">//</span> reviews</h2>
         <div class="reviews" id="reviewList"></div>
       </div>
     </section>
 
     <section class="band" id="skills">
       <div class="wrap">
-        <h2>Skills</h2>
+        <h2><span class="cm">//</span> skills</h2>
         <div class="skills" id="skillList"></div>
       </div>
     </section>
 
     <section class="band alt">
       <div class="wrap two">
-        <div class="panel" id="eduPanel"><h2>Education</h2><div id="education"></div></div>
-        <div class="panel" id="achPanel"><h2>Achievements</h2><div id="achievements"></div></div>
+        <div class="panel" id="eduPanel"><h2><span class="cm">//</span> education</h2><div id="education"></div></div>
+        <div class="panel" id="achPanel"><h2><span class="cm">//</span> achievements</h2><div id="achievements"></div></div>
       </div>
     </section>
 
     <section class="band contact" id="contact">
       <div class="wrap">
-        <h2 id="contactHeading"></h2>
-        <p id="contactText"></p>
-        <div class="links" id="contactLinks"></div>
+        <div class="term wide">
+          <div class="chrome"><i></i><i></i><i></i><span>contact.sh</span></div>
+          <div class="term-body">
+            <p class="ln"><span class="ps">$</span> ./contact.sh</p>
+            <h2 id="contactHeading"></h2>
+            <p class="cm" id="contactText"></p>
+            <div class="links" id="contactLinks"></div>
+          </div>
+        </div>
         <p class="foot" id="foot"></p>
       </div>
     </section>
